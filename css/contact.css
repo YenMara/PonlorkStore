@@ -1,0 +1,224 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+  font-family: battambong;
+  src: url(../font/Battambang/Battambang-Regular.ttf);
+}
+body{
+  font-family: battambong;
+  scroll-behavior: smooth;
+}
+header{
+    width: 100%;
+    height: 70px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: relative;
+    z-index: 999;
+}
+.container{
+    width: 1200px;
+    height: 70px;
+    margin: auto;
+}
+.container nav {
+    display: flex;
+   justify-content: space-between;
+}
+.container nav .navbar-left{
+    width: 230px;
+    height: 70px;
+    padding: 5px;
+}
+.container nav .navbar-left img{
+    width: 100%;
+    height: 100%;
+}
+.container nav .navbar-center{
+    width: 650px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    line-height: 70px;
+    z-index: 99;
+}
+nav .navbar-center .nav-menu{
+    list-style-type: none;
+    display: flex;
+}
+.navbar-center .nav-menu .nav-list{
+    text-decoration: none;
+    display: inline-block;
+    padding: 0px 20px;
+    color: black;
+    font-size: 20px;
+}
+.navbar-center .nav-menu .nav-list:hover{
+    background-color: lightcyan;
+}
+.navbar-center .nav-menu .nav-list .fa-house{
+    margin-right: 7px;
+}
+.navbar-center .nav-menu .nav-list .fa-sort-down{
+    margin-left: 7px;
+}
+.container .navbar-center .nav-item{
+    position: relative;
+}
+.container .navbar-center .nav-item .dropdown{
+    width: 160px;
+    list-style-type: none;
+    overflow: hidden;
+    line-height: 30px;
+    background-color:#fff;
+    position: absolute;
+    top: 150%;
+    right: 0px;
+    border-radius: 5px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    transition: 0.3s;
+    visibility: hidden;
+  }
+  .container .navbar-center .nav-item:hover .dropdown{
+    top: 100%;
+    right: 0px;
+    visibility: visible;
+  }
+  .navbar-center .nav-item .dropdown .drop-list{
+    width: 100%;
+    text-decoration: none;
+    display: inline-block;
+    padding:5px 20px;
+    font-size: 20px;
+    color: rgb(25, 23, 23);
+    font-weight: lighter;
+  }
+  .nav-item .dropdown .drop-list i{
+    margin-top: 5px;
+    float: right;
+    color: rgb(25, 23, 23);
+  }
+  .navbar-center .nav-item .dropdown .drop-list:hover{
+    background-color:aliceblue;
+  }
+.container nav .navbar-right{
+    width: 170px;
+   height: 70px;
+}
+nav .navbar-right .menu{
+    display: flex;
+    list-style-type: none;
+    line-height: 70px;
+}
+.navbar-right .menu .nav-item .nav-list i{
+    font-size: 22px;
+    color: rgb(25, 23, 23);
+    padding: 0 10px;
+}
+.navbar-right .menu .nav-item .nav-list i:hover{
+    color:darkorange;
+}
+  .banner{
+    width: 1000px;
+    height: 650px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  .banner .left{
+    width: 40%;
+    height: 100%;
+    background-image: url(../img/img22.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+  }
+  .banner .left .overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.25);
+    padding-top: 90px;
+    padding-left: 60px;
+    color: white;
+  }
+  .banner .left .overlay p{
+    font-size: 25px;
+    margin-bottom: 10px;
+  }
+  .banner .left .overlay .map{
+    width: 300px;
+    height: 120px;
+    background-color: aqua;
+    margin-top: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  .banner .right{
+    width: 60%;
+    height: 100%;
+  }
+  .banner .right fieldset{
+    width: 500px;
+    height: 100%;
+    background-color: rgba(6, 46, 105, 0.969);
+    padding: 40px 20px 0px 70px;
+    border-radius: 0 10px 10px 0;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    color: white;
+    border: none;
+  }
+  .banner .right fieldset h1{
+    margin-bottom: 20px;
+    margin-top: 10px;
+  }
+  .banner .right fieldset label{
+    font-size: 22px;
+  }
+  .banner .right fieldset .la-1{
+    margin-right: 20px;
+  }
+  .banner .right fieldset input{
+    width: 360px;
+    font-size: 18px;
+    font-family: battambong;
+    padding-inline: 2;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ffffffa1;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  }
+  textarea{
+    width: 360px;
+    height: 100px;
+    font-size: 17px;
+    font-family: battambong;
+    padding: 10px;
+    resize:vertical;
+    border-radius: 10px;
+    background-color: #ffffffa1;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  }
+  button{
+    width: 360px;
+    font-size: 20px;
+    font-family: battambong;
+    padding: 3px 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.1);
+    outline: 2px solid white;
+    box-shadow: 3px 3px 5px black;
+    color: white;
+    margin-left: 5px;
+  }
+  button:hover{
+    outline: 2px solid greenyellow;
+    color: greenyellow;
+    background-color:cadetblue;
+    box-shadow: rgba(230, 241, 24, 0.99) 3px 5px 15px;
+  }
